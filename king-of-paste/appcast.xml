@@ -1,0 +1,18 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>King of Paste</title>
+        <item>
+            <title>1.2</title>
+            <pubDate>Wed, 23 Dec 2026 22:31:15 +0900</pubDate>
+            <link>https://aliendevices.fly/king-of-paste/</link>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- 새 버전이 나오면 앱에서 바로 알려 주고 설치할 수 있습니다.
+- 메뉴 막대 창에 **업데이트 확인** 버튼이 생겼습니다.
+]]></description>
+            <enclosure url="https://aliendevices.fly/downloads/KingOfPaste-1.2.zip" length="1260959" type="application/octet-stream" sparkle:edSignature="mKlN1p2BL2cf8fsXZ9fzYRjdXd9j3ebFVBknAYVB07xZzm9J42ZAXw6dn4+CBLq+WB0S/vyR5dMPF6sNKCX8BA=="/>
+        </item>
+    </channel>
+</rss>
