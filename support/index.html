@@ -19,11 +19,12 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
   :root { --bg:#fafafa; --fg:#111111; --muted:#666666; --dim:#707070; --line:#e2e2e2; }
   * { box-sizing:border-box; margin:0; padding:0; }
   body { background:var(--bg); color:var(--fg); line-height:1.7;
-    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; }
+    font-family:"Poppins","NanumSquare",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; }
   a { color:var(--fg); text-decoration:none; border-bottom:1px solid var(--muted); }
   .wrap { max-width:760px; margin:0 auto; padding:0 24px; }
   nav { padding:28px 0; display:flex; justify-content:space-between; align-items:center; }
@@ -34,14 +35,14 @@
   nav .links a:hover { color:var(--fg); }
   nav .brand, nav .links { white-space:nowrap; }
   @media (max-width:420px) { nav .brand img { width:24px; height:24px; margin-right:7px; vertical-align:-6px; } nav .links a { margin-left:14px; } }
-  @media (max-width:350px) { nav .links a { margin-left:9px; font-size:13px; } }
+  @media (max-width:350px) { nav .brand { font-size:14.5px; } nav .links a { margin-left:9px; font-size:13px; } }
   h1 { font-size:clamp(34px,6vw,52px); letter-spacing:-0.02em; font-weight:700; line-height:1.2; }
   h1 span { color:var(--muted); }
   h2 { font-size:20px; margin:48px 0 12px; letter-spacing:-0.01em; }
   h3 { font-size:16px; margin:28px 0 6px; }
   p, li { color:#3a3a3a; font-size:15.5px; }
   ul { padding-left:20px; margin:6px 0; }
-  .lead { margin-top:16px; font-size:18px; color:var(--muted); max-width:560px; }
+  .lead { margin-top:16px; font-size:18px; color:var(--muted); max-width:560px; word-break:keep-all; }
   .muted { color:var(--muted); }
   body { min-height:100vh; min-height:100dvh; display:flex; flex-direction:column; }
   .wrap { width:100%; }
@@ -98,6 +99,7 @@
   <p>아니요. 녹음 파일은 추가한 기기에만 저장되고 iCloud 동기화와 백업에 포함되지 않습니다. 원본 파일을 보관해 두었다가 새 기기에서 다시 추가해 주세요.</p>
   <h4>앱을 삭제하면 자료도 사라지나요?</h4>
   <p>iCloud에 동기화된 메모와 암기 카드는 앱을 다시 설치하면 돌아옵니다. 녹음 파일은 앱과 함께 삭제되며 되돌릴 수 없습니다.</p>
+  <p style="margin-top:28px">앱 소개는 <a href="/gongin-dumunsa/">공인두문사 소개 페이지</a>에서 볼 수 있습니다.</p>
 
   <h2 id="king-of-paste">복붙의 왕</h2>
   <h4>Option + V를 눌러도 붙여넣기가 되지 않아요.</h4>

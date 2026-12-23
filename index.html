@@ -19,11 +19,12 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
   :root { --bg:#fafafa; --fg:#111111; --muted:#666666; --dim:#707070; --line:#e2e2e2; }
   * { box-sizing:border-box; margin:0; padding:0; }
   body { background:var(--bg); color:var(--fg); line-height:1.7;
-    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; }
+    font-family:"Poppins","NanumSquare",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; }
   a { color:var(--fg); text-decoration:none; border-bottom:1px solid var(--muted); }
   .wrap { max-width:760px; margin:0 auto; padding:0 24px; }
   nav { padding:28px 0; display:flex; justify-content:space-between; align-items:center; }
@@ -34,14 +35,14 @@
   nav .links a:hover { color:var(--fg); }
   nav .brand, nav .links { white-space:nowrap; }
   @media (max-width:420px) { nav .brand img { width:24px; height:24px; margin-right:7px; vertical-align:-6px; } nav .links a { margin-left:14px; } }
-  @media (max-width:350px) { nav .links a { margin-left:9px; font-size:13px; } }
+  @media (max-width:350px) { nav .brand { font-size:14.5px; } nav .links a { margin-left:9px; font-size:13px; } }
   h1 { font-size:clamp(34px,6vw,52px); letter-spacing:-0.02em; font-weight:700; line-height:1.2; }
   h1 span { color:var(--muted); }
   h2 { font-size:20px; margin:48px 0 12px; letter-spacing:-0.01em; }
   h3 { font-size:16px; margin:28px 0 6px; }
   p, li { color:#3a3a3a; font-size:15.5px; }
   ul { padding-left:20px; margin:6px 0; }
-  .lead { margin-top:16px; font-size:18px; color:var(--muted); max-width:560px; }
+  .lead { margin-top:16px; font-size:18px; color:var(--muted); max-width:560px; word-break:keep-all; }
   .muted { color:var(--muted); }
   body { min-height:100vh; min-height:100dvh; display:flex; flex-direction:column; }
   .wrap { width:100%; }
@@ -52,16 +53,12 @@
   footer .copy { margin-top:14px; }
   footer .copy a { color:var(--muted); border-color:var(--dim); margin-right:14px; }
   .hero { padding:72px 0 24px; }
-  .apps { display:grid; gap:1px; background:var(--line); border:1px solid var(--line); margin-top:16px; }
-  .app { background:var(--bg); padding:28px; }
-  .app .top { display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap; }
-  .app h3 { margin:0; font-size:20px; }
-  .app h3 small { color:var(--muted); font-weight:400; font-size:14px; margin-left:8px; }
-  .tag { font-size:12px; color:var(--muted); border:1px solid #ccc; padding:2px 10px; border-radius:999px; white-space:nowrap; }
-  a.tag { color:var(--fg); border-color:var(--muted); padding:4px 14px; font-size:13px; }
-  a.tag:hover { border-color:var(--fg); }
-  .app p { margin-top:10px; }
-  .app .plat { margin-top:12px; font-size:13px; color:var(--dim); }
+  .apps { list-style:none; padding:0; margin-top:16px; border-top:1px solid var(--line); }
+  .apps a { display:flex; justify-content:space-between; align-items:baseline; gap:16px; padding:22px 0; border-bottom:1px solid var(--line); }
+  .apps strong { font-size:20px; }
+  .apps small { color:var(--muted); font-weight:400; font-size:14px; margin-left:4px; }
+  .apps span { color:var(--muted); font-size:14px; white-space:nowrap; }
+  .apps a:hover { border-color:var(--fg); }
 </style>
 </head>
 <body>
@@ -77,24 +74,10 @@
   </section>
 
   <h2 id="apps">Apps</h2>
-  <div class="apps">
-    <article class="app">
-      <div class="top"><h3>공인두문사</h3><a class="tag" href="https://apps.apple.com/kr/app/id6844903422">App Store에서 받기</a></div>
-      <p>공인노무사 시험을 준비하는 수험생을 위한 암기 앱. 1차와 2차 과목별로 자료를 정리해 두고, 틈날 때마다 듣고 보고 외울 수 있습니다.</p>
-      <ul style="margin-top:10px">
-        <li><strong>녹음 듣기</strong>: 강의나 직접 녹음한 파일을 플레이리스트로 듣고, 정한 시간이 되면 저절로 꺼집니다.</li>
-        <li><strong>잠금 화면 메모</strong>: 외워야 할 두문자와 메모를 잠금 화면 위젯에 번갈아 보여 줍니다.</li>
-        <li><strong>암기 카드</strong>: 잊을 때쯤 다시 보여 주는 복습 카드. 카드 파일(.apkg)도 가져올 수 있습니다.</li>
-      </ul>
-      <p>메모와 암기 카드는 iCloud로 기기끼리 동기화됩니다.</p>
-      <p class="plat">iPhone, iPad (iOS 17, iPadOS 17 이상)</p>
-    </article>
-    <article class="app">
-      <div class="top"><h3>복붙의 왕<small>King of Paste</small></h3><a class="tag" href="/king-of-paste/">자세히 보고 내려받기</a></div>
-      <p>여러 줄을 한 번에 넣어 두고, Option + V를 누를 때마다 한 줄씩 붙여넣는 Mac 메뉴 막대 앱. 표나 입력 양식에 목록을 하나씩 옮길 때 창을 오가며 복사하지 않아도 됩니다.</p>
-      <p class="plat">Mac (macOS 14.2 이상)</p>
-    </article>
-  </div>
+  <ul class="apps">
+    <li><a href="/gongin-dumunsa/"><strong>공인두문사</strong><span>iPhone, iPad</span></a></li>
+    <li><a href="/king-of-paste/"><strong>복붙의 왕 <small>King of Paste</small></strong><span>Mac</span></a></li>
+  </ul>
 
   <h2>Contact</h2>
   <p>제휴·문의: <a href="mailto:eunmin@aliendevices.fly">eunmin@aliendevices.fly</a></p>
