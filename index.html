@@ -53,12 +53,15 @@
   footer .copy { margin-top:14px; }
   footer .copy a { color:var(--muted); border-color:var(--dim); margin-right:14px; }
   .hero { padding:72px 0 24px; }
-  .apps { list-style:none; padding:0; margin-top:16px; border-top:1px solid var(--line); }
+  .apps { list-style:none; padding:0; margin-top:0; border-top:1px solid var(--line); }
   .apps a { display:flex; justify-content:space-between; align-items:baseline; gap:16px; padding:22px 0; border-bottom:1px solid var(--line); }
   .apps strong { font-size:20px; }
   .apps small { color:var(--muted); font-weight:400; font-size:14px; margin-left:4px; }
   .apps span { color:var(--muted); font-size:14px; white-space:nowrap; }
   .apps a:hover { border-color:var(--fg); }
+  .apps-head { display:flex; justify-content:space-between; align-items:flex-end; margin-top:24px; }
+  .apps-head h2 { margin:0 0 20px; }
+  .peek { display:block; position:relative; margin:0 12px -11px 0; pointer-events:none; }
 </style>
 </head>
 <body>
@@ -73,7 +76,7 @@
     <p class="lead" style="font-size:15px">Small, well-made apps for iPhone, iPad and Mac.</p>
   </section>
 
-  <h2 id="apps">Apps</h2>
+  <div class="apps-head"><h2 id="apps">Apps</h2><img class="alien peek" src="/alien/peek.svg" alt="" width="130" height="74"></div>
   <ul class="apps">
     <li><a href="/gongin-dumunsa/"><strong>공인두문사</strong><span>iPhone, iPad</span></a></li>
     <li><a href="/king-of-paste/"><strong>복붙의 왕 <small>King of Paste</small></strong><span>Mac</span></a></li>
