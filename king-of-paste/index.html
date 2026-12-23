@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>복붙의 왕 — Alien Devices</title>
+<meta name="description" content="여러 줄을 넣어 두고 Option + V로 한 줄씩 붙여넣는 Mac 메뉴 막대 앱">
+<style>
+  :root { --bg:#0a0a0a; --fg:#ededed; --muted:#8c8c8c; --dim:#5e5e5e; --line:#222222; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--fg); line-height:1.7;
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; }
+  a { color:var(--fg); text-decoration:none; border-bottom:1px solid var(--muted); }
+  .wrap { max-width:760px; margin:0 auto; padding:0 24px; }
+  nav { padding:28px 0; display:flex; justify-content:space-between; align-items:center; }
+  nav .brand { border:0; font-weight:700; letter-spacing:-0.01em; }
+  nav .brand span { color:var(--muted); }
+  nav .links a { border:0; color:var(--muted); margin-left:20px; font-size:14px; }
+  nav .links a:hover { color:var(--fg); }
+  h1 { font-size:clamp(34px,6vw,52px); letter-spacing:-0.02em; font-weight:700; line-height:1.2; }
+  h1 span { color:var(--muted); }
+  h2 { font-size:20px; margin:48px 0 12px; letter-spacing:-0.01em; }
+  h3 { font-size:16px; margin:28px 0 6px; }
+  p, li { color:#cfcfcf; font-size:15.5px; }
+  ul { padding-left:20px; margin:6px 0; }
+  .lead { margin-top:16px; font-size:18px; color:var(--muted); max-width:560px; }
+  .muted { color:var(--muted); }
+  body { min-height:100vh; min-height:100dvh; display:flex; flex-direction:column; }
+  .wrap { width:100%; }
+  main { flex:1 0 auto; }
+  footer { border-top:1px solid var(--line); margin-top:96px; padding:28px 0 40px; font-size:12.5px; color:var(--muted); }
+  footer dl { display:grid; grid-template-columns:auto 1fr; gap:2px 14px; }
+  footer dt { color:var(--dim); }
+  footer .copy { margin-top:14px; }
+  footer .copy a { color:var(--muted); border-color:var(--dim); margin-right:14px; }
+  ol { padding-left:22px; margin:6px 0; }
+  li + li { margin-top:4px; }
+  .appicon { width:96px; height:96px; display:block; margin:32px 0 16px -10px; }
+  .get { display:inline-block; margin-top:28px; padding:11px 24px; background:var(--fg); color:var(--bg); border:0; border-radius:999px; font-weight:600; font-size:15px; }
+  .get:hover { background:#fff; }
+  kbd { font:inherit; font-size:.9em; color:var(--fg); border:1px solid #444; border-radius:5px; padding:1px 7px; white-space:nowrap; }
+</style></head><body>
+<nav class="wrap">
+  <a class="brand" href="/">Alien <span>Devices</span></a>
+  <div class="links"><a href="/#apps">Apps</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a></div>
+</nav>
+<main class="wrap">
+  <img class="appicon" src="/king-of-paste/icon.png" alt="" width="96" height="96">
+  <h1 style="font-size:34px">복붙의 왕 <span>King of Paste</span></h1>
+  <p class="lead">여러 줄을 한 번에 넣어 두고, <kbd>Option + V</kbd>를 누를 때마다 한 줄씩 붙여넣으세요.</p>
+  <a class="get" href="/downloads/KingOfPaste-1.0.zip" download>Mac용 내려받기</a>
+  <p class="muted" style="margin-top:12px;font-size:14px">버전 1.0 · macOS 14.2 이상 · Apple Silicon, Intel · Apple 공증 완료</p>
+
+  <h2>이럴 때 편합니다</h2>
+  <ul>
+    <li>이름이나 번호 목록을 입력 양식에 하나씩 옮겨 적을 때</li>
+    <li>한 줄씩만 붙여넣을 수 있는 칸을 여러 개 채울 때</li>
+    <li>같은 문구 몇 개를 순서대로 반복해서 넣을 때</li>
+  </ul>
+
+  <h2>설치</h2>
+  <ol>
+    <li>내려받은 ZIP 파일을 열어 압축을 풉니다.</li>
+    <li>복붙의 왕을 응용 프로그램 폴더로 옮긴 뒤 실행합니다. 앱은 Dock이 아니라 화면 위 메뉴 막대에 나타납니다.</li>
+    <li><kbd>Option + V</kbd>를 누르면 손쉬운 사용 권한 안내가 나옵니다. 시스템 설정을 열고 복붙의 왕을 켜 주세요.</li>
+  </ol>
+
+  <h2>사용법</h2>
+  <ol>
+    <li>메뉴 막대의 아이콘을 누르고 붙여넣을 글을 한 줄에 하나씩 입력합니다.</li>
+    <li>붙여넣을 앱에서 입력할 곳을 누릅니다.</li>
+    <li><kbd>Option + V</kbd>를 누를 때마다 첫 줄부터 차례로 붙습니다. 마지막 줄 다음에는 첫 줄로 돌아갑니다.</li>
+  </ol>
+
+  <h2>도움말</h2>
+  <h3>손쉬운 사용 권한은 왜 필요한가요?</h3>
+  <p>다른 앱에 붙여넣기 키(Command + V)를 대신 눌러 주기 위해 필요합니다. 입력한 글은 이 앱에서 외부로 전송하지 않습니다.</p>
+  <h3>권한을 켰는데 붙여넣기가 되지 않아요.</h3>
+  <p>시스템 설정 → 개인정보 보호 및 보안 → 손쉬운 사용에서 복붙의 왕을 껐다가 다시 켜 주세요.</p>
+  <h3>첫 줄부터 다시 시작하려면 어떻게 하나요?</h3>
+  <p>입력한 글을 고치면 첫 줄부터 다시 시작합니다. 빈 줄은 건너뜁니다.</p>
+  <h3>알아 두세요.</h3>
+  <ul>
+    <li>붙여넣을 때마다 클립보드의 내용이 그 줄로 바뀝니다.</li>
+    <li>입력한 글은 저장되지 않아 앱을 종료하면 사라집니다.</li>
+    <li>앱이 켜져 있는 동안에는 다른 앱에서 Option + V를 쓸 수 없습니다.</li>
+  </ul>
+  <h3>앱을 지우고 싶어요.</h3>
+  <p>메뉴 막대의 아이콘을 눌러 앱 종료를 누른 다음, 응용 프로그램 폴더에서 휴지통으로 옮기세요.</p>
+
+  <h2>문의</h2>
+  <p><a href="mailto:eunmin@aliendevices.fly">eunmin@aliendevices.fly</a></p>
+</main>
+<footer>
+  <div class="wrap">
+    <dl>
+      <dt>상호</dt><dd>에일리언 디바이스 (Alien Devices)</dd>
+      <dt>대표자</dt><dd>김은민</dd>
+      <dt>사업자등록번호</dt><dd>252-02-03636</dd>
+      <dt>통신판매업 신고</dt><dd>제2026-서울마포-2992호</dd>
+      <dt>주소</dt><dd>서울특별시 마포구 독막로18길 5</dd>
+      <dt>이메일</dt><dd>eunmin@aliendevices.fly</dd>
+    </dl>
+    <p class="copy"><a href="/privacy/">개인정보처리방침</a><a href="/support/">지원</a>© 2026 Alien Devices</p>
+  </div>
+</footer>
+</body></html>
