@@ -67,6 +67,33 @@
   .demo .cap { font-size:13px; color:var(--muted); line-height:1.6; margin-bottom:6px; }
   .demo kbd { margin-right:8px; }
   @media (max-width:520px) { .demo { grid-template-columns:1fr; } }
+  .steps { display:grid; grid-template-columns:1fr 1.45fr; gap:28px 24px; margin-top:16px; }
+  .steps figure { min-width:0; display:flex; flex-direction:column; }
+  .steps figcaption { font-size:14.5px; color:#3a3a3a; line-height:1.6; margin-bottom:12px; word-break:keep-all; }
+  .steps figcaption b { color:var(--fg); }
+  .mac { border:1px solid #d5d5d5; border-radius:14px; background:#fff; color:#222; line-height:1.45; overflow:hidden; box-shadow:0 6px 20px rgba(0,0,0,.07);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif; font-size:12.5px; }
+  .mac.alert { padding:18px 16px 16px; }
+  .mac.alert svg { display:block; margin-bottom:10px; }
+  .mac.alert strong { display:block; font-size:13.5px; margin-bottom:6px; word-break:keep-all; }
+  .mac .btn { display:block; text-align:center; border-radius:999px; padding:6px 10px; margin-top:8px; background:#ececec; }
+  .mac .hit { outline:3px solid #5b4be0; outline-offset:2px; }
+  .mac .bar { display:flex; align-items:center; gap:6px; padding:11px 14px; border-bottom:1px solid #ececec; font-weight:600; font-size:13px; }
+  .mac .bar i { width:9px; height:9px; border-radius:50%; background:#d4d4d4; }
+  .mac .bar span { margin-left:8px; }
+  .mac .row { display:flex; align-items:center; gap:10px; padding:10px 14px; font-size:13px; }
+  .mac .row + .row { border-top:1px solid #f0f0f0; }
+  .mac .row img, .mac .row .ico { width:26px; height:26px; flex:none; }
+  .mac .row .ico { border-radius:7px; background:#e4e4e4; }
+  .mac .row .name { flex:1; min-width:0; }
+  .mac .row .bone { flex:none; height:8px; border-radius:4px; background:#e9e9e9; }
+  .mac .row .gap { flex:1; }
+  .mac .sw { flex:none; width:36px; height:21px; border-radius:999px; background:#dcdcdc; position:relative; }
+  .mac .sw::after { content:""; position:absolute; top:2px; left:2px; width:17px; height:17px; border-radius:50%; background:#fff; }
+  .mac .sw.on { background:#2f7cf6; }
+  .mac .sw.on::after { left:17px; }
+  .mac .me { background:#f4f2ff; font-weight:600; }
+  @media (max-width:560px) { .steps { grid-template-columns:1fr; } }
   .alien { float:right; height:240px; width:auto; margin:24px 24px 0 24px; }
   @media (max-width:640px) { .alien { height:150px; margin:8px 8px 0 12px; } }
 </style></head><body>
@@ -120,9 +147,39 @@
     <li>Chrome에서 ‘의심스러운 다운로드 차단됨’이 나올 수 있습니다. 아직 내려받은 사람이 적은 새 파일에 나오는 경고입니다. 이 페이지(aliendevices.fly)에서 받은 파일인지 확인한 뒤, 옆의 화살표(&gt;)를 누르고 ‘의심스러운 파일 다운로드’를 선택하세요.</li>
     <li>내려받은 ZIP 파일을 열어 압축을 풉니다.</li>
     <li>복붙의 왕을 응용 프로그램 폴더로 옮긴 뒤 실행합니다. 앱은 Dock이 아니라 화면 위 메뉴 막대에 나타납니다.</li>
-    <li><kbd>Option + V</kbd>를 누르면 손쉬운 사용 권한 안내가 나옵니다. 시스템 설정을 열고 복붙의 왕을 켜 주세요.</li>
+    <li>붙여넣기 권한을 한 번 켜 줍니다. 바로 아래 <a href="#permission">권한 켜는 방법</a>을 그림으로 확인하세요.</li>
     <li>1.2부터는 새 버전이 나오면 앱이 알려 주고 바로 설치할 수 있습니다.</li>
   </ol>
+
+  <h3 id="permission">권한 켜는 방법</h3>
+  <p>복붙의 왕이 다른 앱에 대신 붙여넣으려면 macOS의 허락이 필요합니다. 처음 한 번만 켜면 됩니다.</p>
+  <div class="steps">
+    <figure>
+      <figcaption><b>1.</b> 글을 입력할 곳을 누르고 <kbd>Option + V</kbd>를 누릅니다. 이 창이 나오면 <b>시스템 설정 열기</b>를 누르세요.</figcaption>
+      <div class="mac alert" role="img" aria-label="복붙의 왕에 손쉬운 사용 권한이 필요하다는 창. 두 버튼 가운데 아래쪽의 시스템 설정 열기를 누릅니다.">
+        <svg width="34" height="40" viewBox="0 0 34 40" aria-hidden="true"><path d="M9 18v-6a8 8 0 0 1 16 0v6" fill="none" stroke="#a9b0b8" stroke-width="4"/><rect x="3" y="17" width="28" height="21" rx="3" fill="#e9b04a"/></svg>
+        <strong>복붙의 왕에 손쉬운 사용 권한이 필요합니다</strong>
+        <span class="btn">나중에</span>
+        <span class="btn hit">시스템 설정 열기</span>
+      </div>
+    </figure>
+    <figure>
+      <figcaption><b>2.</b> 열린 목록에서 <b>복붙의 왕</b> 오른쪽의 스위치를 켭니다. Mac 암호나 Touch ID를 물으면 직접 입력하세요.</figcaption>
+      <div class="mac" role="img" aria-label="시스템 설정의 앱 목록. 복붙의 왕 오른쪽에 있는 스위치가 켜져 있습니다.">
+        <div class="bar"><i></i><i></i><i></i><span>기기 제어 및 데이터 접근</span></div>
+        <div class="row"><span class="ico"></span><span class="bone" style="width:84px"></span><span class="gap"></span><span class="sw"></span></div>
+        <div class="row me"><img src="/king-of-paste/icon.png" alt="" width="26" height="26"><span class="name">복붙의 왕</span><span class="sw on hit"></span></div>
+        <div class="row"><span class="ico"></span><span class="bone" style="width:112px"></span><span class="gap"></span><span class="sw"></span></div>
+        <div class="row"><span class="ico"></span><span class="bone" style="width:64px"></span><span class="gap"></span><span class="sw"></span></div>
+      </div>
+    </figure>
+  </div>
+  <p style="margin-top:18px"><b>3.</b> 원래 쓰던 앱으로 돌아가 <kbd>Option + V</kbd>를 다시 누르면 넣어 둔 글의 첫 줄이 붙습니다.</p>
+  <ul style="margin-top:12px">
+    <li><strong>설정을 직접 찾을 때:</strong> 시스템 설정 → 개인정보 보호 및 보안 → <strong>기기 제어 및 데이터 접근</strong>으로 갑니다. macOS 버전에 따라 이 항목의 이름이 <strong>손쉬운 사용</strong>일 수 있습니다. 왼쪽 메뉴에 따로 있는 ‘손쉬운 사용’은 다른 설정입니다.</li>
+    <li><strong>목록에 복붙의 왕이 없을 때:</strong> 목록 아래의 + 버튼을 누르고 응용 프로그램 폴더에서 복붙의 왕을 고르세요.</li>
+    <li><strong>켰는데도 붙지 않을 때:</strong> 스위치를 껐다가 다시 켜거나, 앱을 종료한 뒤 다시 실행해 보세요.</li>
+  </ul>
 
   <h2>사용법</h2>
   <ol>
