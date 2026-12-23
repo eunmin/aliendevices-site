@@ -54,28 +54,96 @@
   footer .copy a { color:var(--muted); border-color:var(--dim); margin-right:14px; }
   .get { display:inline-block; margin-top:28px; padding:11px 24px; background:var(--fg); color:var(--bg); border:0; border-radius:999px; font-weight:600; font-size:15px; }
   .get:hover { background:#333; }
+  .appicon { width:84px; height:84px; display:block; margin:36px 0 18px; border-radius:19px; border:1px solid var(--line); }
+  .feat { display:grid; grid-template-columns:1fr 270px; gap:48px; align-items:center; margin-top:72px; }
+  .feat h2 { margin-top:0; }
+  .feat li + li { margin-top:6px; }
+  .feat img { width:100%; height:auto; border-radius:28px; border:1px solid var(--line); }
+  @media (max-width:640px) { .feat { grid-template-columns:1fr; gap:24px; margin-top:56px; } .feat img { max-width:240px; margin:0 auto; } }
 </style></head><body>
 <nav class="wrap">
   <a class="brand" href="/"><img src="/logo/logo-black.svg" alt="" width="28" height="28">Alien <span>Devices</span></a>
   <div class="links"><a href="/#apps">Apps</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a></div>
 </nav>
 <main class="wrap">
-  <h1 style="font-size:34px;margin-top:40px">공인두문사</h1>
-  <p class="lead">공인노무사 시험을 준비하는 수험생을 위한 암기 앱. 1차와 2차 과목별로 자료를 정리해 두고, 틈날 때마다 듣고 보고 외울 수 있습니다.</p>
+  <img class="appicon" src="/gongin-dumunsa/icon.png" alt="" width="84" height="84">
+  <h1 style="font-size:34px">공인두문사</h1>
+  <p class="lead">공인노무사 시험을 준비하는 수험생을 위한 암기 앱. 이동할 때는 듣고, 휴대폰을 켤 때는 보고, 자리에 앉으면 카드로 복습하세요.</p>
   <a class="get" href="https://apps.apple.com/kr/app/id6844903422">App Store에서 받기</a>
-  <p class="muted" style="margin-top:12px;font-size:14px">iPhone, iPad · iOS 17, iPadOS 17 이상</p>
+  <p class="muted" style="margin-top:12px;font-size:14px">무료 · iPhone, iPad · iOS 17, iPadOS 17 이상</p>
 
-  <h2>녹음 듣기</h2>
-  <p>강의나 직접 녹음한 파일을 플레이리스트로 듣고, 정한 시간이 되면 저절로 꺼집니다.</p>
+  <section class="feat">
+    <div>
+      <h2>녹음 듣기</h2>
+      <ul>
+        <li>직접 녹음한 파일(mp3, m4a)을 과목별 플레이리스트로 정리합니다.</li>
+        <li>화면을 꺼도 이어서 들을 수 있습니다.</li>
+        <li>15초 앞뒤로 이동하거나 반복해서 들을 수 있습니다.</li>
+        <li>10분에서 90분까지 시간을 정해 두면 저절로 꺼집니다.</li>
+      </ul>
+    </div>
+    <img src="/gongin-dumunsa/player.webp" alt="녹음을 재생하는 화면. 15초 이동, 자동 종료, 반복 버튼이 있습니다." width="270" height="587" loading="lazy">
+  </section>
 
-  <h2>잠금 화면 메모</h2>
-  <p>외워야 할 두문자와 메모를 잠금 화면 위젯에 번갈아 보여 줍니다.</p>
+  <section class="feat">
+    <div>
+      <h2>잠금 화면 메모</h2>
+      <ul>
+        <li>두문자와 핵심 내용을 적어 두면 잠금 화면 위젯에 번갈아 나옵니다.</li>
+        <li>메모가 바뀌는 간격은 30초부터 하루까지 고를 수 있습니다.</li>
+        <li>과목이나 메모별로 위젯에 표시할지 정할 수 있습니다.</li>
+        <li>메모에 이미지도 넣을 수 있습니다.</li>
+      </ul>
+    </div>
+    <img src="/gongin-dumunsa/lockscreen.webp" alt="잠금 화면 아래쪽 위젯에 쟁의행위 두문자 메모가 표시된 모습" width="270" height="587" loading="lazy">
+  </section>
 
-  <h2>암기 카드</h2>
-  <p>잊을 때쯤 다시 보여 주는 복습 카드. 카드 파일(.apkg)도 가져올 수 있습니다.</p>
+  <section class="feat">
+    <div>
+      <h2>암기 카드</h2>
+      <ul>
+        <li>기억한 정도를 고르면 다음에 복습할 날짜를 정해 줍니다.</li>
+        <li>기본, 양방향, 빈칸 카드를 만들 수 있습니다.</li>
+        <li>다른 앱에서 만든 카드 파일(.apkg)을 가져올 수 있습니다.</li>
+      </ul>
+    </div>
+    <img src="/gongin-dumunsa/review.webp" alt="암기 카드의 정답 화면. 다시, 어려움, 알맞음, 쉬움 중에서 고릅니다." width="270" height="587" loading="lazy">
+  </section>
 
-  <h2>기기 간 동기화</h2>
-  <p>메모와 암기 카드는 iCloud로 기기끼리 동기화됩니다.</p>
+  <section class="feat">
+    <div>
+      <h2>학습 통계</h2>
+      <ul>
+        <li>앞으로 복습할 카드가 며칠에 몇 장인지 미리 봅니다.</li>
+        <li>복습한 횟수와 기억한 비율을 확인합니다.</li>
+        <li>과목이나 덱별로, 30일에서 1년까지 볼 수 있습니다.</li>
+      </ul>
+    </div>
+    <img src="/gongin-dumunsa/stats.webp" alt="복습 예정과 복습 수를 막대그래프로 보여 주는 학습 통계 화면" width="270" height="587" loading="lazy">
+  </section>
+
+  <section class="feat">
+    <div>
+      <h2>내 시험에 맞게</h2>
+      <ul>
+        <li>1차, 2차, 또는 둘 다 고를 수 있습니다.</li>
+        <li>선택과목을 고르면 필요한 과목만 표시됩니다.</li>
+        <li>나중에 시험을 바꿔도 다른 과목의 자료는 지워지지 않습니다.</li>
+      </ul>
+    </div>
+    <img src="/gongin-dumunsa/subjects.webp" alt="1차와 2차 과목이 나뉘어 표시된 녹음 듣기 화면" width="270" height="587" loading="lazy">
+  </section>
+
+  <h2>내 자료는 내 기기와 내 iCloud에</h2>
+  <ul>
+    <li>회원가입과 광고가 없습니다.</li>
+    <li>메모와 암기 카드는 iCloud로 기기끼리 동기화됩니다.</li>
+    <li>녹음 파일은 추가한 기기에만 저장됩니다.</li>
+  </ul>
+  <p style="margin-top:8px">자세한 내용은 <a href="/privacy/">개인정보처리방침</a>을 확인해 주세요.</p>
+
+  <h2>알아 두세요</h2>
+  <p>시험 문제나 강의 같은 학습 자료는 들어 있지 않으며, 직접 자료를 추가해 사용하는 앱입니다. 개인 학습용 앱으로, 공인노무사 시험을 주관하는 기관과 관련이 없습니다.</p>
 
   <h2>도움말과 문의</h2>
   <p>사용법과 자주 묻는 질문은 <a href="/support/#gongin">지원 페이지</a>에서 볼 수 있습니다.</p>
