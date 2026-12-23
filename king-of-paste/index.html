@@ -6,7 +6,7 @@
 <title>복붙의 왕 — Alien Devices</title>
 <meta name="description" content="여러 줄을 넣어 두고 Option + V로 한 줄씩 붙여넣는 Mac 메뉴 막대 앱">
 <link rel="canonical" href="https://aliendevices.fly/king-of-paste/">
-<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
@@ -20,7 +20,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-  :root { --bg:#0a0a0a; --fg:#ededed; --muted:#8c8c8c; --dim:#5e5e5e; --line:#222222; }
+  :root { --bg:#fafafa; --fg:#111111; --muted:#666666; --dim:#707070; --line:#e2e2e2; }
   * { box-sizing:border-box; margin:0; padding:0; }
   body { background:var(--bg); color:var(--fg); line-height:1.7;
     font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; }
@@ -28,14 +28,18 @@
   .wrap { max-width:760px; margin:0 auto; padding:0 24px; }
   nav { padding:28px 0; display:flex; justify-content:space-between; align-items:center; }
   nav .brand { border:0; font-weight:700; letter-spacing:-0.01em; }
+  nav .brand img { width:28px; height:28px; margin-right:9px; vertical-align:-8px; }
   nav .brand span { color:var(--muted); }
   nav .links a { border:0; color:var(--muted); margin-left:20px; font-size:14px; }
   nav .links a:hover { color:var(--fg); }
+  nav .brand, nav .links { white-space:nowrap; }
+  @media (max-width:420px) { nav .brand img { width:24px; height:24px; margin-right:7px; vertical-align:-6px; } nav .links a { margin-left:14px; } }
+  @media (max-width:350px) { nav .links a { margin-left:9px; font-size:13px; } }
   h1 { font-size:clamp(34px,6vw,52px); letter-spacing:-0.02em; font-weight:700; line-height:1.2; }
   h1 span { color:var(--muted); }
   h2 { font-size:20px; margin:48px 0 12px; letter-spacing:-0.01em; }
   h3 { font-size:16px; margin:28px 0 6px; }
-  p, li { color:#cfcfcf; font-size:15.5px; }
+  p, li { color:#3a3a3a; font-size:15.5px; }
   ul { padding-left:20px; margin:6px 0; }
   .lead { margin-top:16px; font-size:18px; color:var(--muted); max-width:560px; }
   .muted { color:var(--muted); }
@@ -51,11 +55,11 @@
   li + li { margin-top:4px; }
   .appicon { width:96px; height:96px; display:block; margin:32px 0 16px -10px; }
   .get { display:inline-block; margin-top:28px; padding:11px 24px; background:var(--fg); color:var(--bg); border:0; border-radius:999px; font-weight:600; font-size:15px; }
-  .get:hover { background:#fff; }
-  kbd { font:inherit; font-size:.9em; color:var(--fg); border:1px solid #444; border-radius:5px; padding:1px 7px; white-space:nowrap; }
+  .get:hover { background:#333; }
+  kbd { font:inherit; font-size:.9em; color:var(--fg); border:1px solid #bbb; border-radius:5px; padding:1px 7px; white-space:nowrap; }
 </style></head><body>
 <nav class="wrap">
-  <a class="brand" href="/">Alien <span>Devices</span></a>
+  <a class="brand" href="/"><img src="/logo/logo-black.svg" alt="" width="28" height="28">Alien <span>Devices</span></a>
   <div class="links"><a href="/#apps">Apps</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a></div>
 </nav>
 <main class="wrap">

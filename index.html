@@ -6,7 +6,7 @@
 <title>Alien Devices</title>
 <meta name="description" content="Alien Devices — small, well-made apps for iPhone, iPad and Mac.">
 <link rel="canonical" href="https://aliendevices.fly/">
-<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
@@ -20,7 +20,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-  :root { --bg:#0a0a0a; --fg:#ededed; --muted:#8c8c8c; --dim:#5e5e5e; --line:#222222; }
+  :root { --bg:#fafafa; --fg:#111111; --muted:#666666; --dim:#707070; --line:#e2e2e2; }
   * { box-sizing:border-box; margin:0; padding:0; }
   body { background:var(--bg); color:var(--fg); line-height:1.7;
     font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; }
@@ -28,18 +28,22 @@
   .wrap { max-width:760px; margin:0 auto; padding:0 24px; }
   nav { padding:28px 0; display:flex; justify-content:space-between; align-items:center; }
   nav .brand { border:0; font-weight:700; letter-spacing:-0.01em; }
+  nav .brand img { width:28px; height:28px; margin-right:9px; vertical-align:-8px; }
   nav .brand span { color:var(--muted); }
   nav .links a { border:0; color:var(--muted); margin-left:20px; font-size:14px; }
   nav .links a:hover { color:var(--fg); }
+  nav .brand, nav .links { white-space:nowrap; }
+  @media (max-width:420px) { nav .brand img { width:24px; height:24px; margin-right:7px; vertical-align:-6px; } nav .links a { margin-left:14px; } }
+  @media (max-width:350px) { nav .links a { margin-left:9px; font-size:13px; } }
   h1 { font-size:clamp(34px,6vw,52px); letter-spacing:-0.02em; font-weight:700; line-height:1.2; }
   h1 span { color:var(--muted); }
   h2 { font-size:20px; margin:48px 0 12px; letter-spacing:-0.01em; }
   h3 { font-size:16px; margin:28px 0 6px; }
-  p, li { color:#cfcfcf; font-size:15.5px; }
+  p, li { color:#3a3a3a; font-size:15.5px; }
   ul { padding-left:20px; margin:6px 0; }
   .lead { margin-top:16px; font-size:18px; color:var(--muted); max-width:560px; }
   .muted { color:var(--muted); }
-  #page { min-height:100vh; min-height:100dvh; display:flex; flex-direction:column; }
+  body { min-height:100vh; min-height:100dvh; display:flex; flex-direction:column; }
   .wrap { width:100%; }
   main { flex:1 0 auto; }
   footer { border-top:1px solid var(--line); margin-top:96px; padding:28px 0 40px; font-size:12.5px; color:var(--muted); }
@@ -53,29 +57,16 @@
   .app .top { display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap; }
   .app h3 { margin:0; font-size:20px; }
   .app h3 small { color:var(--muted); font-weight:400; font-size:14px; margin-left:8px; }
-  .tag { font-size:12px; color:var(--muted); border:1px solid #333; padding:2px 10px; border-radius:999px; white-space:nowrap; }
+  .tag { font-size:12px; color:var(--muted); border:1px solid #ccc; padding:2px 10px; border-radius:999px; white-space:nowrap; }
   a.tag { color:var(--fg); border-color:var(--muted); padding:4px 14px; font-size:13px; }
   a.tag:hover { border-color:var(--fg); }
   .app p { margin-top:10px; }
   .app .plat { margin-top:12px; font-size:13px; color:var(--dim); }
-  [hidden] { display:none !important; }
-  #zg, #hud button { font:inherit; font-size:14px; line-height:1.4; color:var(--fg); background:var(--bg); border:1px solid #444; border-radius:999px; padding:10px 18px; cursor:pointer; white-space:nowrap; }
-  #zg { margin-top:28px; }
-  #zg:hover, #hud button:hover { border-color:var(--fg); }
-  #zg:focus-visible, #hud :focus-visible { outline:2px solid var(--fg); outline-offset:2px; }
-  #world { position:fixed; top:0; left:0; width:100%; touch-action:none; z-index:5; }
-  #hud { position:fixed; left:0; right:0; bottom:0; z-index:6; display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:10px 22px; padding:12px 16px calc(12px + env(safe-area-inset-bottom)); background:var(--bg); border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
-  #hud b { color:var(--fg); font-weight:600; font-variant-numeric:tabular-nums; display:inline-block; min-width:2.6em; text-align:right; }
-  #hud label { display:flex; align-items:center; gap:10px; }
-  #hud input { width:150px; accent-color:#ededed; }
-  .zg { overflow:hidden; }
-  .zg #page { visibility:hidden; }
 </style>
 </head>
 <body>
-<div id="page">
 <nav class="wrap">
-  <a class="brand" href="/">Alien <span>Devices</span></a>
+  <a class="brand" href="/"><img src="/logo/logo-black.svg" alt="" width="28" height="28">Alien <span>Devices</span></a>
   <div class="links"><a href="/#apps">Apps</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a></div>
 </nav>
 <main class="wrap">
@@ -83,7 +74,6 @@
     <h1>Alien <span>Devices</span></h1>
     <p class="lead">일상의 작은 불편을 덜어 주는, 작고 잘 만든 앱을 만듭니다.</p>
     <p class="lead" style="font-size:15px">Small, well-made apps for iPhone, iPad and Mac.</p>
-    <button id="zg" type="button" hidden>중력 끄기</button>
   </section>
 
   <h2 id="apps">Apps</h2>
@@ -122,14 +112,4 @@
     <p class="copy"><a href="/privacy/">개인정보처리방침</a><a href="/support/">지원</a>© 2026 Alien Devices</p>
   </div>
 </footer>
-</div>
-<canvas id="world" hidden aria-hidden="true"></canvas>
-<div id="hud" role="region" aria-label="물리 엔진 계기판" hidden>
-  <span>Rapier 2D · WebAssembly</span>
-  <span>물체 <b id="hn">0</b></span><span>계산 <b id="hm">0</b> ms</span><span><b id="hf">0</b> fps</span>
-  <label>입자 <input id="balls" type="range" min="0" max="5000" step="50" value="0"></label>
-  <button id="grav" type="button" aria-pressed="false">중력 켜기</button>
-  <button id="back" type="button">되돌리기</button>
-</div>
-<script type="module" src="/zero-g/zero-g.js"></script>
 </body></html>
